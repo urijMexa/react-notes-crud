@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-notes-crud/static/css/main.ae798ef3.css",
+    "main.js": "/react-notes-crud/static/js/main.36f037bb.js",
+    "static/js/453.d7446e4a.chunk.js": "/react-notes-crud/static/js/453.d7446e4a.chunk.js",
+    "index.html": "/react-notes-crud/index.html",
+    "main.ae798ef3.css.map": "/react-notes-crud/static/css/main.ae798ef3.css.map",
+    "main.36f037bb.js.map": "/react-notes-crud/static/js/main.36f037bb.js.map",
+    "453.d7446e4a.chunk.js.map": "/react-notes-crud/static/js/453.d7446e4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ae798ef3.css",
+    "static/js/main.36f037bb.js"
+  ]
+}
